@@ -1,4 +1,4 @@
 #nodemodule
-nodemodules/
+node_modules/
 #environment variable
 .env
